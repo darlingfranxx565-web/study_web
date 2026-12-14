@@ -1,0 +1,11 @@
+
+body{
+    h1 ,h2{
+        background-color: blue;
+        color: white;
+    }
+    p{
+        color: red;
+        background-color: white;
+    }
+}
